@@ -1,0 +1,9 @@
+{
+  "game_name": "黑神话：悟空",
+  "platform": "steam",
+  "controller_model": "KeyLinker G5",
+  "play_style": "beginner",
+  "issues": ["right_stick_drift", "too_sensitive", "trigger_slow"],
+  "user_text": "我主要玩动作游戏，希望闪避和锁定操作更顺手，摇杆不要太灵敏，新手也能直接用。",
+  "enable_ai": false
+}
